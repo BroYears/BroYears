@@ -28,14 +28,14 @@ path[fill="#216e39"] { fill: #0f766e; }
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="180.4423146702269" height="8" fill="#b07219"/>
-                    <rect mask="url(#languages-bar)" x="180.4423146702269" y="0" width="172.23622208441446" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="352.67853675464136" y="0" width="46.01158224579904" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="398.6901190004404" y="0" width="34.4966444144186" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="433.186763414859" y="0" width="22.81895538342745" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="456.00571879828647" y="0" width="2.236627907750656" height="8" fill="#336790"/>
-                    <rect mask="url(#languages-bar)" x="458.2423467060371" y="0" width="1.0571605752834201" height="8" fill="#dad8d8"/>
-                    <rect mask="url(#languages-bar)" x="459.29950728132053" y="0" width="0.7004927186794748" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="180.4162889379053" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="180.4162889379053" y="0" width="171.56923958153143" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="351.9855285194367" y="0" width="45.683651179429255" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="397.66917969886595" y="0" width="35.722009863023274" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="433.39118956188923" y="0" width="22.62769116194743" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="456.0188807238367" y="0" width="2.238198303783648" height="8" fill="#336790"/>
+                    <rect mask="url(#languages-bar)" x="458.2570790276203" y="0" width="1.0482996528172759" height="8" fill="#dad8d8"/>
+                    <rect mask="url(#languages-bar)" x="459.30537868043757" y="0" width="0.6946213195624075" height="8" fill="#89e051"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -47,8 +47,8 @@ path[fill="#216e39"] { fill: #0f766e; }
                                 Java
                             </div>
                             <small>
-                                <div>11.4 MB</div>
-                                <div>39.23%</div>
+                                <div>11.5 MB</div>
+                                <div>39.22%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -60,7 +60,7 @@ path[fill="#216e39"] { fill: #0f766e; }
                             </div>
                             <small>
                                 <div>2.93 MB</div>
-                                <div>10%</div>
+                                <div>9.93%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -72,7 +72,7 @@ path[fill="#216e39"] { fill: #0f766e; }
                             </div>
                             <small>
                                 <div>1.45 MB</div>
-                                <div>4.96%</div>
+                                <div>4.92%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -97,8 +97,8 @@ path[fill="#216e39"] { fill: #0f766e; }
                                 TypeScript
                             </div>
                             <small>
-                                <div>10.9 MB</div>
-                                <div>37.44%</div>
+                                <div>11 MB</div>
+                                <div>37.3%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -109,8 +109,8 @@ path[fill="#216e39"] { fill: #0f766e; }
                                 JavaScript
                             </div>
                             <small>
-                                <div>2.20 MB</div>
-                                <div>7.5%</div>
+                                <div>2.29 MB</div>
+                                <div>7.77%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -121,7 +121,7 @@ path[fill="#216e39"] { fill: #0f766e; }
                                 PLpgSQL
                             </div>
                             <small>
-                                <div>142 kB</div>
+                                <div>143 kB</div>
                                 <div>0.49%</div>
                             </small>
                         </div>
